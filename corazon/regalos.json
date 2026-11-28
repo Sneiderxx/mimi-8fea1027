@@ -1,0 +1,150 @@
+{
+  "_como_editar": "Cada regalo: n (1-18), tipo (carta | foto | video | audio), titulo, texto, foto (ruta dentro de public, o vacío), audio (ruta o vacío), video (opcional). Cambia los textos con libertad: son borradores. Las fotos viven en public/corazon/fotos/. Para tu voz del 18, graba voz18.mp3 y ponlo en public/corazon/.",
+  "regalos": [
+    {
+      "n": 1,
+      "tipo": "carta",
+      "titulo": "El día que llegaste",
+      "texto": "Todo empezó el 3 de abril, en La Playita de Don Concho. Yo estaba en mi restaurante como cualquier día, y de repente ya no era cualquier día. Desde entonces, ese lugar huele a mariscos y a ti.",
+      "foto": "corazon/fotos/01_juntos.jpg",
+      "audio": ""
+    },
+    {
+      "n": 2,
+      "tipo": "carta",
+      "titulo": "La excusa perfecta",
+      "texto": "¿Te acuerdas de las procesiones? A ninguno de los dos nos gustan, jaja. Pero era la excusa para irnos juntos en el baby de mi mamá, y la habría usado mil veces más.",
+      "foto": "corazon/fotos/06_locos.jpg",
+      "audio": ""
+    },
+    {
+      "n": 3,
+      "tipo": "carta",
+      "titulo": "Esa primera comida",
+      "texto": "Después de las procesiones fuimos a comer a un restaurante. Lo que más recuerdo no es la comida: es que no quería que se acabara la plática.",
+      "foto": "corazon/fotos/02_risas.jpg",
+      "audio": ""
+    },
+    {
+      "n": 4,
+      "tipo": "carta",
+      "titulo": "Tacos con vista",
+      "texto": "Nuestra primera cita fue al día siguiente: unos tacos con vista. La vista estaba bonita, pero yo casi no la vi. Estaba ocupado viéndote a ti.",
+      "foto": "corazon/fotos/05_sonrisa.jpg",
+      "audio": ""
+    },
+    {
+      "n": 5,
+      "tipo": "carta",
+      "titulo": "No quería llevarte",
+      "texto": "Al otro día, por la tarde, te fui a dejar a tu casa. Fue la primera vez que me costó tanto despedirme de alguien. Todavía me cuesta.",
+      "foto": "corazon/fotos/14_cielo.jpg",
+      "audio": ""
+    },
+    {
+      "n": 6,
+      "tipo": "carta",
+      "titulo": "Volver a verte",
+      "texto": "Y al día siguiente ya te estaba viendo otra vez: subiste a mi casa en carretera. Ahí supe que esto no iba a ser algo de unos días.",
+      "foto": "corazon/fotos/03_besito.jpg",
+      "audio": ""
+    },
+    {
+      "n": 7,
+      "tipo": "foto",
+      "titulo": "Berry y green apple",
+      "texto": "Fridays: fajitas mixtas y nuestros smoothies, el berry y el green apple. Desde ese día, cada vez que veo uno de esos colores me acuerdo de ti.",
+      "foto": "corazon/fotos/07_smoothies.jpg",
+      "audio": ""
+    },
+    {
+      "n": 8,
+      "tipo": "foto",
+      "titulo": "Tu mano y la mía",
+      "texto": "Encima de un menú de Fridays, sin pensarlo mucho. Mi foto favorita no es de paisajes: es de tu mano junto a la mía.",
+      "foto": "corazon/fotos/08_manos.jpg",
+      "audio": ""
+    },
+    {
+      "n": 9,
+      "tipo": "carta",
+      "titulo": "Función para dos",
+      "texto": "Fuimos al cine a ver Back Room. Te confieso algo: me acuerdo más de tenerte a mi lado que de la película.",
+      "foto": "corazon/fotos/04_caritas.jpg",
+      "audio": ""
+    },
+    {
+      "n": 10,
+      "tipo": "foto",
+      "titulo": "La Antigua",
+      "texto": "Caminar contigo por La Antigua, con el arco de fondo y tú abrazada a mí. Si me preguntan qué es un día perfecto, les enseño esta foto.",
+      "foto": "corazon/fotos/09_antigua.jpg",
+      "audio": ""
+    },
+    {
+      "n": 11,
+      "tipo": "foto",
+      "titulo": "Besito bajo el arco",
+      "texto": "Tú mandando besitos a la cámara y yo intentando salir serio. Obviamente ganaste tú.",
+      "foto": "corazon/fotos/10_arco.jpg",
+      "audio": ""
+    },
+    {
+      "n": 12,
+      "tipo": "foto",
+      "titulo": "Nosotros en el espejo",
+      "texto": "Esta foto me encanta porque somos tal cual: tú abrazándome y yo intentando que el celular no tape todo. Quiero muchas fotos más así.",
+      "foto": "corazon/fotos/11_espejo.jpg",
+      "audio": ""
+    },
+    {
+      "n": 13,
+      "tipo": "carta",
+      "titulo": "El Cerro de la Cruz",
+      "texto": "Subimos al Cerro de la Cruz y vimos La Antigua desde arriba. Me gustó verla así contigo: chiquita, tranquila, y nosotros dos encima de todo.",
+      "foto": "corazon/fotos/12_arco_calle.jpg",
+      "audio": ""
+    },
+    {
+      "n": 14,
+      "tipo": "foto",
+      "titulo": "Las ruinas",
+      "texto": "Sentados arriba de las ruinas, con el cielo de fondo, haciendo poses. Tienen cientos de años y aun así lo más bonito ahí eras tú.",
+      "foto": "corazon/fotos/13_ruinas.jpg",
+      "audio": ""
+    },
+    {
+      "n": 15,
+      "tipo": "carta",
+      "titulo": "Zoológico y Bonanza",
+      "texto": "El zoológico, Bonanza… cada salida contigo se vuelve un recuerdo que guardo. No importa a dónde vayamos: contigo todo es plan.",
+      "foto": "corazon/fotos/16_espejo2.jpg",
+      "audio": ""
+    },
+    {
+      "n": 16,
+      "tipo": "foto",
+      "titulo": "Halloween",
+      "texto": "La chica más bonita disfrazada de pesadilla, y yo feliz a tu lado. Hasta con garras y sangre falsa eres lo más tierno que he visto.",
+      "foto": "corazon/fotos/15_halloween.jpg",
+      "audio": ""
+    },
+    {
+      "n": 17,
+      "tipo": "video",
+      "titulo": "Nuestra historia",
+      "texto": "Junté nuestra historia en una película chiquita. Es corta, pero apenas vamos empezando. Lo mejor es lo que viene.",
+      "foto": "corazon/historia_poster.jpg",
+      "video": "corazon/historia.mp4",
+      "audio": ""
+    },
+    {
+      "n": 18,
+      "tipo": "audio",
+      "titulo": "Mi voz para ti",
+      "texto": "Feliz cumpleaños, Maddy. Dieciocho años, y tengo la suerte de vivir este contigo. Este último regalo quería decírtelo con mi voz.",
+      "foto": "corazon/fotos/17_beso.jpg",
+      "audio": "corazon/voz18.mp3"
+    }
+  ]
+}

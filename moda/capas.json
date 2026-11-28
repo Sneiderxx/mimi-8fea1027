@@ -1,0 +1,487 @@
+{
+"pelo_medio": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Medio recogido",
+"x": 366,
+"y": 19,
+"w": 284,
+"h": 500
+},
+"pelo_coletas": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Dos coletas",
+"x": 368,
+"y": 20,
+"w": 282,
+"h": 497
+},
+"top_tubo": {
+"cat": "top",
+"z": 40,
+"nombre": "Top strapless",
+"x": 384,
+"y": 372,
+"w": 252,
+"h": 243,
+"piel": 1
+},
+"top_globo": {
+"cat": "top",
+"z": 46,
+"nombre": "Blusa globo",
+"x": 286,
+"y": 265,
+"w": 439,
+"h": 350,
+"piel": 1
+},
+"top_cardigan": {
+"cat": "top",
+"z": 46,
+"nombre": "Cárdigan",
+"x": 257,
+"y": 262,
+"w": 505,
+"h": 483,
+"piel": 1
+},
+"top_camiseta": {
+"cat": "top",
+"z": 46,
+"nombre": "Camiseta",
+"x": 328,
+"y": 263,
+"w": 363,
+"h": 352,
+"piel": 1
+},
+"top_corset": {
+"cat": "top",
+"z": 40,
+"nombre": "Corsé",
+"x": 384,
+"y": 272,
+"w": 252,
+"h": 367,
+"piel": 1
+},
+"top_sudadera": {
+"cat": "top",
+"z": 48,
+"nombre": "Hoodie",
+"x": 258,
+"y": 205,
+"w": 491,
+"h": 582,
+"piel": 1
+},
+"top_marinera": {
+"cat": "top",
+"z": 46,
+"nombre": "Marinera",
+"x": 309,
+"y": 242,
+"w": 403,
+"h": 376,
+"piel": 1
+},
+"top_volantes": {
+"cat": "top",
+"z": 46,
+"nombre": "Volantes",
+"x": 292,
+"y": 337,
+"w": 431,
+"h": 278,
+"piel": 1
+},
+"falda_plisada": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Falda plisada",
+"x": 325,
+"y": 583,
+"w": 369,
+"h": 252,
+"piel": 1
+},
+"falda_tul": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Falda de tul",
+"x": 178,
+"y": 538,
+"w": 661,
+"h": 672,
+"piel": 1
+},
+"short_alto": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Short",
+"x": 348,
+"y": 586,
+"w": 324,
+"h": 199,
+"piel": 1
+},
+"zap_merceditas": {
+"cat": "zapatos",
+"z": 30,
+"nombre": "Merceditas",
+"x": 388,
+"y": 1337,
+"w": 244,
+"h": 175,
+"piel": 1
+},
+"zap_tacon": {
+"cat": "zapatos",
+"z": 30,
+"nombre": "Tacones",
+"x": 390,
+"y": 1350,
+"w": 237,
+"h": 161,
+"piel": 1
+},
+"zap_botines": {
+"cat": "zapatos",
+"z": 30,
+"nombre": "Botines",
+"x": 391,
+"y": 1308,
+"w": 237,
+"h": 204,
+"piel": 1
+},
+"zap_botas": {
+"cat": "zapatos",
+"z": 30,
+"nombre": "Botas",
+"x": 379,
+"y": 1056,
+"w": 260,
+"h": 453
+},
+"zap_sandalias": {
+"cat": "zapatos",
+"z": 30,
+"nombre": "Sandalias",
+"x": 388,
+"y": 1313,
+"w": 245,
+"h": 203
+},
+"acc_aretes_estrella": {
+"cat": "aretes",
+"z": 70,
+"nombre": "Estrellitas",
+"x": 441,
+"y": 159,
+"w": 144,
+"h": 17
+},
+"acc_aretes_aro": {
+"cat": "aretes",
+"z": 70,
+"nombre": "Aros",
+"x": 433,
+"y": 164,
+"w": 158,
+"h": 35
+},
+"acc_mono": {
+"cat": "cabeza",
+"z": 92,
+"nombre": "Moño grande",
+"x": 313,
+"y": 3,
+"w": 382,
+"h": 319,
+"piel": 1
+},
+"acc_diadema": {
+"cat": "cabeza",
+"z": 92,
+"nombre": "Diadema",
+"x": 435,
+"y": 24,
+"w": 160,
+"h": 96,
+"piel": 1
+},
+"pelo_largo": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Lacio largo",
+"x": 389,
+"y": 14,
+"w": 244,
+"h": 432
+},
+"pelo_ondas": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Ondas",
+"x": 369,
+"y": 15,
+"w": 278,
+"h": 433
+},
+"pelo_coleta": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Coleta alta",
+"x": 430,
+"y": 7,
+"w": 224,
+"h": 269
+},
+"pelo_monitos": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Moñitos",
+"x": 408,
+"y": 8,
+"w": 207,
+"h": 164
+},
+"pelo_trenza": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Trenza",
+"x": 376,
+"y": 19,
+"w": 232,
+"h": 589
+},
+"pelo_bob": {
+"cat": "pelo",
+"z": 80,
+"nombre": "Bob",
+"x": 415,
+"y": 19,
+"w": 193,
+"h": 221
+},
+"falda_midi": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Falda midi",
+"x": 260,
+"y": 566,
+"w": 500,
+"h": 696,
+"piel": 1
+},
+"falda_volantes": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Falda volantes",
+"x": 317,
+"y": 566,
+"w": 386,
+"h": 291,
+"piel": 1
+},
+"pantalon_ancho": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Pantalón ancho",
+"x": 314,
+"y": 557,
+"w": 388,
+"h": 869,
+"piel": 1
+},
+"pantalon_jean": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Jean",
+"x": 351,
+"y": 549,
+"w": 315,
+"h": 841,
+"piel": 1
+},
+"pantalon_campana": {
+"cat": "abajo",
+"z": 44,
+"nombre": "Campana",
+"x": 283,
+"y": 566,
+"w": 444,
+"h": 899,
+"piel": 1
+},
+"vestido_princesa": {
+"cat": "vestido",
+"z": 50,
+"nombre": "Princesa",
+"x": 6,
+"y": 337,
+"w": 1010,
+"h": 1190,
+"piel": 1
+},
+"vestido_verano": {
+"cat": "vestido",
+"z": 50,
+"nombre": "Verano",
+"x": 288,
+"y": 347,
+"w": 445,
+"h": 662,
+"piel": 1
+},
+"vestido_slip": {
+"cat": "vestido",
+"z": 50,
+"nombre": "Satín",
+"x": 350,
+"y": 331,
+"w": 318,
+"h": 945,
+"piel": 1
+},
+"vestido_babydoll": {
+"cat": "vestido",
+"z": 50,
+"nombre": "Babydoll",
+"x": 303,
+"y": 270,
+"w": 416,
+"h": 609,
+"piel": 1
+},
+"vestido_lolita": {
+"cat": "vestido",
+"z": 50,
+"nombre": "Dulce",
+"x": 179,
+"y": 249,
+"w": 653,
+"h": 774,
+"piel": 1
+},
+"vestido_cumple": {
+"cat": "vestido",
+"z": 50,
+"nombre": "Cumple 18",
+"x": 276,
+"y": 359,
+"w": 451,
+"h": 554,
+"piel": 1
+},
+"zap_tenis": {
+"cat": "zapatos",
+"z": 30,
+"nombre": "Tenis",
+"x": 383,
+"y": 1362,
+"w": 254,
+"h": 148
+},
+"zap_bailarinas": {
+"cat": "zapatos",
+"z": 30,
+"nombre": "Bailarinas",
+"x": 380,
+"y": 1330,
+"w": 259,
+"h": 181,
+"piel": 1
+},
+"acc_tiara": {
+"cat": "cabeza",
+"z": 92,
+"nombre": "Tiara",
+"x": 455,
+"y": 17,
+"w": 120,
+"h": 44,
+"piel": 1
+},
+"acc_bolso": {
+"cat": "bolso",
+"z": 95,
+"nombre": "Bolso",
+"x": 397,
+"y": 271,
+"w": 284,
+"h": 465,
+"piel": 1
+},
+"acc_bolso_corazon": {
+"cat": "bolso",
+"z": 95,
+"nombre": "Bolso corazón",
+"x": 326,
+"y": 271,
+"w": 289,
+"h": 464,
+"piel": 1
+},
+"acc_lentes": {
+"cat": "lentes",
+"z": 90,
+"nombre": "Lentes",
+"x": 446,
+"y": 113,
+"w": 139,
+"h": 45,
+"piel": 1
+},
+"acc_lentes_corazon": {
+"cat": "lentes",
+"z": 90,
+"nombre": "Lentes corazón",
+"x": 438,
+"y": 114,
+"w": 152,
+"h": 60,
+"piel": 1
+},
+"acc_collar": {
+"cat": "cuello",
+"z": 60,
+"nombre": "Collar",
+"x": 438,
+"y": 187,
+"w": 206,
+"h": 236,
+"piel": 1
+},
+"acc_choker": {
+"cat": "cuello",
+"z": 60,
+"nombre": "Choker",
+"x": 465,
+"y": 234,
+"w": 95,
+"h": 45,
+"piel": 1
+},
+"acc_perlas": {
+"cat": "aretes",
+"z": 70,
+"nombre": "Perlas",
+"x": 442,
+"y": 162,
+"w": 141,
+"h": 14
+},
+"acc_pulsera": {
+"cat": "muñeca",
+"z": 96,
+"nombre": "Pulsera",
+"x": 264,
+"y": 708,
+"w": 470,
+"h": 102
+}
+}
